@@ -1,26 +1,16 @@
-<table>
-<tr>
-<td width="68%">
+<div align="center">
 
 # 👋 Olá, eu sou Rodrigo de Almeida Silveira
 
-### Software Development • Data • Artificial Intelligence • Research • Education • Operations
+### Desenvolvimento de Software • Dados • Inteligência Artificial • Pesquisa • Educação • Gestão de Operações
 
-Profissional com trajetória multidisciplinar em **tecnologia, desenvolvimento de sistemas, gestão de processos, educação e operações**.
+Profissional com trajetória multidisciplinar em **tecnologia, desenvolvimento de sistemas, gestão de processos, educação, logística e operações**.
 
 Atualmente sou **mestrando em Ciência da Computação pela Universidade Federal de São Paulo — UNIFESP**, com pesquisa relacionada ao ensino adaptativo de lógica de programação apoiado por Inteligência Artificial.
 
-### Desenvolvimento de Software • Dados • Inteligência Artificial • Pesquisa • Educação • Gestão de Operações
+**Desenvolvimento de Software • Dados • Inteligência Artificial • Pesquisa • Educação • Gestão de Operações**
 
-</td>
-
-<td width="32%" align="center">
-
-<img src="./assets/my-photos/rodrigo-profile.png" width="240px" alt="Rodrigo de Almeida Silveira"/>
-
-</td>
-</tr>
-</table>
+</div>
 
 ---
 
