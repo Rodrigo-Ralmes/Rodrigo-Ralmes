@@ -8,8 +8,6 @@ Profissional com trajetória multidisciplinar em **tecnologia, desenvolvimento d
 
 Atualmente sou **mestrando em Ciência da Computação pela Universidade Federal de São Paulo — UNIFESP**, com pesquisa relacionada ao ensino adaptativo de lógica de programação apoiado por Inteligência Artificial.
 
-**Desenvolvimento de Software • Dados • Inteligência Artificial • Pesquisa • Educação • Gestão de Operações**
-
 </div>
 
 ---
