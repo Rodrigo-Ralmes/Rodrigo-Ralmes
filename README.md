@@ -131,29 +131,64 @@ Projetos acadêmicos e experimentais envolvendo Ciência da Computação, ensino
 
 ## 🏗️ Sistemas e soluções desenvolvidas
 
-Minha trajetória inclui o desenvolvimento de sistemas voltados principalmente à digitalização e melhoria de processos organizacionais.
+Minha trajetória inclui o desenvolvimento e a evolução de sistemas voltados à **digitalização de processos, treinamento corporativo, logística, controle operacional e gestão de recursos**.
 
-Entre as soluções desenvolvidas estão:
+### 📅 CCL Agendamentos — SAG
+**Sistema Web de Agendamento de Salas — 2026**
 
-- **CCL Agendamentos — SAG**  
-  Sistema Web de Agendamento de Salas — 2026
+> 🚧 **Em desenvolvimento — lançamento previsto para setembro de 2026**
 
-- **CCL Treinamento**  
-  Plataforma Web de Treinamento Corporativo — 2023
+Plataforma desenvolvida para **agendamento, controle e otimização de salas e espaços corporativos**, centralizando reservas, disponibilidade, horários e gestão de recursos.
+
+**Principais objetivos:**
+
+- 📅 Agendamento e gestão de salas
+- ✅ Controle de disponibilidade
+- 👥 Gestão de usuários e acessos
+- 🕒 Organização de horários e reservas
+- 📊 Apoio à gestão de recursos corporativos
+
+🌐 [Conhecer a versão em desenvolvimento](https://v1.cclagendamento.com.br/)
+
+---
+
+### 🎓 CCL Treinamento
+**Plataforma Web de Treinamento Corporativo — 2023**
+
+Plataforma desenvolvida para apoiar o treinamento de **motoristas, colaboradores e parceiros**, integrando cursos, matrículas, avaliações, certificações, carteirinhas digitais, validações e acompanhamento da aprendizagem.
+
+#### Evolução da plataforma
+
+**V1 — Versão inicial**  
+Primeira versão responsável pela digitalização do processo de acesso e treinamento.
+
+🔗 [Acessar versão V1](https://v1.ccltreinamento.com.br/login)
+
+**V2 — Versão atual**  
+Evolução da plataforma com melhorias de interface, internacionalização e experiência de acesso.
+
+🌐 [Conhecer a versão atual](https://v2.ccltreinamento.com.br/home)
+
+**V3 — Próxima geração**
+
+> 🚧 **Em desenvolvimento — lançamento previsto para janeiro de 2027**
+
+Nova versão com revisão da interface, experiência do usuário e ampliação das funcionalidades.
+
+🌐 [Conhecer a versão em desenvolvimento](https://v3.ccltreinamento.com.br/home)
+
+---
+
+### 🧩 Outros sistemas desenvolvidos
 
 - **Sistema de Controle de Avaliações Aplicadas aos Motoristas** — 2017
-
 - **Sistema Integrado de Serviços Logísticos** — 2013
-
 - **Sistema de Controle de Equipamento de Proteção Individual** — 2008
-
 - **Sistema de Controle de Sinistros** — 2006
-
 - **Sistema de Controle de Liberação de Motoristas** — 2006
-
 - **Sistema de Controle de Treinamento de Motoristas** — 2003
 
-> Alguns sistemas foram desenvolvidos para ambientes corporativos e, por questões de confidencialidade e segurança, seus códigos-fonte não podem ser disponibilizados publicamente. Quando possível, serão apresentados estudos de caso, documentação técnica, arquitetura ou versões demonstrativas.
+> Alguns sistemas foram desenvolvidos para ambientes corporativos e, por questões de **confidencialidade, segurança e proteção de dados**, seus códigos-fonte não podem ser disponibilizados publicamente. Sempre que possível, serão apresentados **estudos de caso, documentação técnica, arquitetura, screenshots ou versões demonstrativas**.
 
 ---
 
