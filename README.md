@@ -159,21 +159,23 @@ Entre as soluções desenvolvidas estão:
 
 ## 🎓 Formação & Pesquisa
 
-### 🔬 Mestrando em Ciência da Computação
+### 🔬 Mestrado em Ciência da Computação
 
 **Universidade Federal de São Paulo — UNIFESP**
 
-Pesquisa relacionada ao desenvolvimento de:
+Pesquisa em andamento relacionada ao desenvolvimento de uma plataforma web para o ensino adaptativo de lógica de programação apoiada por Inteligência Artificial.
 
-**Plataforma Web para Ensino Adaptativo de Lógica de Programação baseada em Inteligência Artificial**
+**Orientador:** [Prof. Dr. Ezequiel Roberto Zorzal](https://ezequielzorzal.com/)
 
-Principais áreas relacionadas:
+🔗 [Grupo de alunos e orientandos](https://ezequielzorzal.com/#team)
 
-- Inteligência Artificial
-- Ensino Adaptativo
-- Plataformas Web Educacionais
-- Personalização da Aprendizagem
-- Tecnologias Educacionais Inteligentes
+#### 🧠 unifespIA — Plataforma Web Adaptativa
+
+> 🚧 **Projeto em desenvolvimento**
+
+Plataforma web desenvolvida no contexto da pesquisa de mestrado, integrando **Inteligência Artificial, gamificação, aprendizagem adaptativa e personalização**.
+
+🌐 [Versão em desenvolvimento da unifespIA](https://unifespia.ralmes.com.br/)
 
 ### 💻 Desenvolvimento Web Full Stack
 
